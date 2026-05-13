@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "HolidayAPI.Domain/1.0.0": {
+        "runtime": {
+          "HolidayAPI.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "HolidayAPI.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

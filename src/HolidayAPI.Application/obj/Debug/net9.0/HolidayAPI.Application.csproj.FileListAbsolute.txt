@@ -1,0 +1,17 @@
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.csproj.AssemblyReference.cache
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.AssemblyInfoInputs.cache
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.AssemblyInfo.cs
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.csproj.CoreCompileInputs.cache
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Application.deps.json
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Application.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Application.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Domain.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Infrastructure.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Domain.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Application\bin\Debug\net9.0\HolidayAPI.Infrastructure.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayA.4BA70B6D.Up2Date
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\refint\HolidayAPI.Application.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\HolidayAPI.Application.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Application\obj\Debug\net9.0\ref\HolidayAPI.Application.dll

@@ -1,0 +1,11 @@
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\bin\Debug\net9.0\HolidayAPI.Domain.deps.json
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\bin\Debug\net9.0\HolidayAPI.Domain.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\bin\Debug\net9.0\HolidayAPI.Domain.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.AssemblyInfoInputs.cache
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.AssemblyInfo.cs
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.csproj.CoreCompileInputs.cache
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\refint\HolidayAPI.Domain.dll
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\HolidayAPI.Domain.pdb
+D:\3-Personal\Holidays\src\HolidayAPI.Domain\obj\Debug\net9.0\ref\HolidayAPI.Domain.dll
